@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Word</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="banner">
+    <div class="logo-area">
+        <img src="logo.png" class="logo">
+        <h1>Sitio Web Educativo</h1>
+    </div>
+    <nav class="menu">
+        <a href="pagina3.html">Inicio</a>
+        <a href="word.html" class="activo">Word</a>
+        <a href="excel.html">Excel</a>
+        <a href="powerpoint.html">PowerPoint</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+</header>
+
+<section class="banner-imagen">
+    <img src="banner.gif" alt="Banner Word">
+</section>
+
+<div class="submenu-esquina">
+    <button onclick="mostrarInformacion()">📄 Información</button>
+    <button onclick="mostrarJuego()">🎮 Video y Juego</button>
+</div>
+
+<section class="contenedor">
+
+<div id="informacion">
+
+    <div class="card-info fila">
+        <div class="texto">
+            <h2>¿Qué es Microsoft Word?</h2>
+            <p>
+                Microsoft Word es un programa informático de procesamiento de textos creado por la empresa Microsoft.
+                Este programa permite escribir, editar, modificar y organizar documentos digitales.
+            </p>
+            <p>
+                Word es una de las herramientas más utilizadas en el ámbito educativo y laboral,
+                ya que facilita la creación de trabajos, tareas, informes y documentos formales.
+            </p>
+            <p>
+                Forma parte del paquete Microsoft Office y es fundamental para desarrollar habilidades digitales básicas.
+            </p>
+        </div>
+
+        <div class="imagen">
+            <img src="word1.png">
+        </div>
+    </div>
+
+    <div class="card-info">
+        <h2>¿Para qué sirve Microsoft Word?</h2>
+        <p>
+            Microsoft Word sirve para crear, editar y dar formato a documentos digitales de manera sencilla y ordenada.
+            Permite mejorar la presentación de los textos y trabajar de forma más eficiente.
+        </p>
+        <ul>
+            <li>Elaborar tareas y trabajos escolares</li>
+            <li>Redactar cartas, oficios y documentos</li>
+            <li>Crear informes y proyectos académicos</li>
+            <li>Aplicar formato al texto (tamaño, color y tipo de letra)</li>
+            <li>Guardar, imprimir y compartir documentos</li>
+        </ul>
+    </div>
+
+    <div class="card-info fila">
+        <div class="texto">
+            <h2>Herramientas de Word</h2>
+            <p>
+                Microsoft Word cuenta con diversas herramientas que ayudan a mejorar la escritura,
+                la organización y la presentación de los documentos.
+            </p>
+            <ul>
+                <li>Corrector ortográfico y gramatical</li>
+                <li>Formato de texto: negrita, cursiva y subrayado</li>
+                <li>Inserción de imágenes y formas</li>
+                <li>Creación de tablas para organizar información</li>
+                <li>Configuración de márgenes y páginas</li>
+            </ul>
+        </div>
+
+        <div class="imagen">
+            <img src="word2.png">
+        </div>
+    </div>
+
+</div>
+
+
+    <div id="videoJuego" class="grid oculto">
+
+        <div class="card">
+            <h3>📹 Video educativo</h3>
+           <iframe width="100%" height="220"
+             src="https://player.vimeo.com/video/1154510327?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479"
+             width="1920"
+            height="856" 
+            frameborder="0" 
+            allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" 
+            referrerpolicy="strict-origin-when-cross-origin" 
+            title="MICROSOFT WORD QUE ES Y PARA QUE SIRVE CADA PESTAÑAS">
+           </iframe>
+     </iframe>
+        </div>
+
+        <div class="card">
+            <h3>🎮 Juego interactivo</h3>
+            <iframe width="100%" height="360"
+                src="https://scratch.mit.edu/projects/1259651340/embed"
+                allowfullscreen></iframe>
+        </div>
+
+    </div>
+
+</section>
+
+<script>
+function mostrarInformacion() {
+    document.getElementById("informacion").style.display = "block";
+    document.getElementById("videoJuego").style.display = "none";
+}
+
+function mostrarJuego() {
+    document.getElementById("informacion").style.display = "none";
+    document.getElementById("videoJuego").style.display = "grid";
+}
+</script>
+
+</body>
+</html>
+
+
+

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>PowerPoint</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="powerpoint">
+
+<header class="banner">
+    <div class="logo-area">
+        <img src="logo.png" class="logo">
+        <h1>Sitio Web Educativo</h1>
+    </div>
+    <nav class="menu">
+        <a href="pagina3.html">Inicio</a>
+        <a href="word.html">Word</a>
+        <a href="excel.html">Excel</a>
+        <a href="powerpoint.html" class="activo">PowerPoint</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+</header>
+<section class="banner-imagen">
+    <img src="banner.gif" alt="Banner Word">
+</section>
+
+<div class="submenu-esquina">
+    <button onclick="mostrarInformacion()">📄 Información</button>
+    <button onclick="mostrarJuego()">🎮 Video y Juego</button>
+</div>
+
+<section class="contenedor">
+
+    <div id="informacion">
+
+        <div class="card-info fila">
+            <div class="texto">
+                <h2>¿Qué es Microsoft PowerPoint?</h2>
+                <p>
+                    Microsoft PowerPoint es un programa informático creado por la empresa Microsoft
+                    que sirve para crear presentaciones digitales mediante diapositivas.
+                </p>
+                <p>
+                    PowerPoint forma parte del paquete Microsoft Office y es muy utilizado en el ámbito
+                    educativo, ya que permite explicar temas de forma clara, visual y ordenada.
+                </p>
+                <p>
+                    Gracias a este programa, los estudiantes pueden presentar información utilizando
+                    texto, imágenes, gráficos y videos, facilitando la comprensión de los contenidos.
+                </p>
+            </div>
+
+            <div class="imagen">
+                <img src="powerpoint1.png" alt="Microsoft PowerPoint">
+            </div>
+        </div>
+
+        <div class="card-info">
+            <h2>¿Para qué sirve Microsoft PowerPoint?</h2>
+            <p>
+                Microsoft PowerPoint sirve para crear presentaciones visuales que ayudan a explicar
+                información de manera atractiva y organizada.
+            </p>
+
+            <ul>
+                <li>Realizar exposiciones escolares</li>
+                <li>Explicar temas frente a la clase</li>
+                <li>Presentar proyectos y trabajos</li>
+                <li>Mostrar imágenes, esquemas y gráficos</li>
+                <li>Compartir información de forma digital</li>
+                <li>Guardar y proyectar presentaciones</li>
+            </ul>
+        </div>
+
+        <div class="card-info fila">
+            <div class="texto">
+                <h2>Herramientas y funcionalidades de Microsoft PowerPoint</h2>
+                <p>
+                    Microsoft PowerPoint cuenta con diversas herramientas que permiten crear
+                    presentaciones dinámicas y llamativas.
+                </p>
+
+                <ul>
+                    <li><b>Diapositivas:</b> son las páginas donde se coloca la información.</li>
+                    <li><b>Diseños y temas:</b> cambian el estilo y los colores.</li>
+                    <li><b>Formato de texto:</b> modifica letra, tamaño y color.</li>
+                    <li><b>Inserción de imágenes y videos:</b> agrega contenido visual.</li>
+                    <li><b>Animaciones:</b> hacen que los elementos se muevan.</li>
+                    <li><b>Transiciones:</b> efectos al cambiar de diapositiva.</li>
+                </ul>
+            </div>
+
+            <div class="imagen">
+                <img src="powerpoint2.png" alt="Herramientas de PowerPoint">
+            </div>
+        </div>
+
+    </div>
+
+    <div id="videoJuego" class="grid oculto">
+
+        <div class="card">
+            <h3>📹 Video educativo</h3>
+            <iframe width="100%" height="220"
+             src="https://player.vimeo.com/video/1154510882?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" 
+             width="1920"
+            height="856" 
+             frameborder="0" 
+             allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" 
+             referrerpolicy="strict-origin-when-cross-origin" 
+            title="MICROSOFT POWERPOINT QUE ES Y PARA QUE SIRVE CADA PESTAÑA">
+        </iframe>
+        </div>
+
+        <div class="card">
+            <h3>🎮 Juego interactivo</h3>
+               <iframe src="https://scratch.mit.edu/projects/1260584284/embed" 
+               allowtransparency="true" 
+               width="485" height="402" 
+               frameborder="0" 
+               scrolling="no" 
+               allowfullscreen>
+
+               </iframe>
+        </div>
+
+    </div>
+
+</section>
+
+<script>
+function mostrarInformacion() {
+    document.getElementById("informacion").style.display = "block";
+    document.getElementById("videoJuego").style.display = "none";
+}
+
+function mostrarJuego() {
+    document.getElementById("informacion").style.display = "none";
+    document.getElementById("videoJuego").style.display = "grid";
+}
+</script>
+
+</body>
+</html>
+

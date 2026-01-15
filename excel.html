@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Excel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="banner">
+    <div class="logo-area">
+        <img src="logo.png" class="logo">
+        <h1>Sitio Web Educativo</h1>
+    </div>
+    <nav class="menu">
+        <a href="pagina3.html">Inicio</a>
+        <a href="word.html">Word</a>
+        <a href="excel.html" class="activo">Excel</a>
+        <a href="powerpoint.html">PowerPoint</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+</header>
+<section class="banner-imagen">
+    <img src="banner.gif" alt="Banner Word">
+</section>
+
+<div class="submenu-esquina">
+    <button onclick="mostrarInformacion()">📄 Información</button>
+    <button onclick="mostrarJuego()">🎮 Video y Juego</button>
+</div>
+
+<section class="contenedor">
+
+    <div id="informacion">
+
+        <div class="card-info fila">
+            <div class="texto">
+                <h2>¿Qué es Microsoft Excel?</h2>
+                <p>
+                    Microsoft Excel es un programa informático desarrollado por la empresa Microsoft que
+                    sirve para trabajar con hojas de cálculo.
+                </p>
+                <p>
+                    Este programa permite organizar información en filas y columnas, facilitando el
+                    manejo de datos numéricos y textos. Forma parte del paquete Microsoft Office y es
+                    muy utilizado en el ámbito educativo y laboral.
+                </p>
+            </div>
+
+            <div class="imagen">
+                <img src="excel1.png" alt="Microsoft Excel">
+            </div>
+        </div>
+
+        <div class="card-info">
+            <h2>¿Para qué sirve Microsoft Excel?</h2>
+            <p>
+                Microsoft Excel sirve para organizar, calcular y analizar información de manera digital.
+                Permite trabajar con números, textos y fórmulas de forma clara y ordenada.
+            </p>
+
+            <ul>
+                <li>Realizar cálculos matemáticos</li>
+                <li>Crear tablas de datos</li>
+                <li>Elaborar listas de estudiantes y notas</li>
+                <li>Hacer presupuestos y controles</li>
+                <li>Crear gráficos</li>
+            </ul>
+        </div>
+
+        <div class="card-info fila">
+            <div class="texto">
+                <h2>Herramientas y funcionalidades de Microsoft Excel</h2>
+                <p>
+                    Microsoft Excel cuenta con diversas herramientas y funciones que permiten trabajar
+                    de forma más rápida y eficiente con la información.
+                </p>
+
+                <ul>
+                    <li><b>Celdas:</b> espacios donde se escriben los datos.</li>
+                    <li><b>Fórmulas:</b> realizan cálculos automáticos.</li>
+                    <li><b>Funciones:</b> como SUMA, PROMEDIO y CONTAR.</li>
+                    <li><b>Tablas:</b> organizan la información.</li>
+                    <li><b>Gráficos:</b> representan datos visualmente.</li>
+                    <li><b>Guardar e imprimir:</b> conserva la información.</li>
+                </ul>
+            </div>
+
+            <div class="imagen">
+                <img src="excel2.png" alt="Herramientas de Excel">
+            </div>
+        </div>
+
+    </div>
+
+    <div id="videoJuego" class="grid oculto">
+
+        <div class="card">
+            <h3>📹 Video educativo</h3>
+            <iframe width="100%" height="220"
+           src="https://player.vimeo.com/video/1154510132?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" 
+             width="1920"
+            height="856" 
+           frameborder="0" 
+           allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" 
+           referrerpolicy="strict-origin-when-cross-origin" 
+           title="MICROSOFT EXCEL QUE ES Y PARA QUE SIRVE CADA PESTAÑA">
+           </iframe>
+        </div>
+
+        <div class="card">
+            <h3>🎮 Juego interactivo</h3>
+                <iframe src="https://scratch.mit.edu/projects/1261907407/embed" 
+                allowtransparency="true" 
+                width="485"
+                height="402" 
+                frameborder="0" 
+                scrolling="no" 
+                allowfullscreen>
+                </iframe>
+        </div>
+
+    </div>
+
+</section>
+
+<script>
+function mostrarInformacion() {
+    document.getElementById("informacion").style.display = "block";
+    document.getElementById("videoJuego").style.display = "none";
+}
+
+function mostrarJuego() {
+    document.getElementById("informacion").style.display = "none";
+    document.getElementById("videoJuego").style.display = "grid";
+}
+</script>
+
+</body>
+</html>
